@@ -1,0 +1,2 @@
+Welcome to the my-journey-to-ai wiki! Here I will be making my journey through ai. I will have all my projects here for you to look at! It might not 
+be that impressive but I assure  you that I will be learning. So if you want to, stick along for the journey. Also, go follow me on YouTube at wavez3967 if you would like to see more!
